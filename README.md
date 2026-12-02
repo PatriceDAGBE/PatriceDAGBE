@@ -10,9 +10,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><sub>🎓&nbsp;&nbsp;EDUCATION</sub><br><b>MSc in Artificial Intelligence</b><br>EPITECH Paris</td>
-    <td align="center" width="33%"><sub>📊&nbsp;&nbsp;EXPERIENCE</sub><br><b>Data Scientist intern</b><br>FedaPay</td>
-    <td align="center" width="33%"><sub>🤖&nbsp;&nbsp;ROBOTICS</sub><br><b>3rd place</b><br>Tekbot Robotics Challenge 2025</td>
+    <td align="center" width="33%"><sub>&nbsp;&nbsp;EDUCATION</sub><br><b>MSc in Artificial Intelligence</b><br>EPITECH Paris</td>
+    <td align="center" width="33%"><sub>&nbsp;&nbsp;EXPERIENCE</sub><br><b>Data Scientist intern</b><br>FedaPay</td>
+    <td align="center" width="33%"><sub>&nbsp;&nbsp;ROBOTICS</sub><br><b>3rd place</b><br>Tekbot Robotics Challenge 2025</td>
   </tr>
 </table>
 
