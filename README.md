@@ -17,7 +17,7 @@
 <table>
   <tr>
     <td width="50%"><a href="https://patricedagbe.com/work/tektrivia"><img src="https://patricedagbe.com/og/en/work/tektrivia" alt="TekTrivia" width="100%"></a></td>
-    <td width="50%"><a href="https://patricedagbe.com/work/gomoku-ai"><img src="https://patricedagbe.com/og/en/work/gomoku-ai" alt="Gomoku AI" width="100%"></a></td>
+    <td width="50%"><a href="https://patricedagbe.com/work/gomoku-ai"><img src="https://patricedagbe.com/og/en/work/gomoku-ai?v=2" alt="Gomoku AI" width="100%"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://patricedagbe.com/work/my-torch"><img src="https://patricedagbe.com/og/en/work/my-torch" alt="My Torch" width="100%"></a></td>
